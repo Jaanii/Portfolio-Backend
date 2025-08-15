@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\johna\\source\\repos\\DistansAkademin\\Portfolio\\PortfolioAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59E90F73-FF9B-4065-89FA-78F8A0E4A36B}|PortfolioAPI\\PortfolioAPI.csproj|c:\\users\\johna\\source\\repos\\distansakademin\\portfolio\\portfolioapi\\portfolioapi\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59E90F73-FF9B-4065-89FA-78F8A0E4A36B}|PortfolioAPI\\PortfolioAPI.csproj|solutionrelative:portfolioapi\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59E90F73-FF9B-4065-89FA-78F8A0E4A36B}|PortfolioAPI\\PortfolioAPI.csproj|c:\\users\\johna\\source\\repos\\distansakademin\\portfolio\\portfolioapi\\portfolioapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59E90F73-FF9B-4065-89FA-78F8A0E4A36B}|PortfolioAPI\\PortfolioAPI.csproj|solutionrelative:portfolioapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59E90F73-FF9B-4065-89FA-78F8A0E4A36B}|PortfolioAPI\\PortfolioAPI.csproj|c:\\users\\johna\\source\\repos\\distansakademin\\portfolio\\portfolioapi\\portfolioapi\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59E90F73-FF9B-4065-89FA-78F8A0E4A36B}|PortfolioAPI\\PortfolioAPI.csproj|solutionrelative:portfolioapi\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59E90F73-FF9B-4065-89FA-78F8A0E4A36B}|PortfolioAPI\\PortfolioAPI.csproj|c:\\users\\johna\\source\\repos\\distansakademin\\portfolio\\portfolioapi\\portfolioapi\\data\\portfolioapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59E90F73-FF9B-4065-89FA-78F8A0E4A36B}|PortfolioAPI\\PortfolioAPI.csproj|solutionrelative:portfolioapi\\data\\portfolioapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\johna\\source\\repos\\DistansAkademin\\Portfolio\\PortfolioAPI\\PortfolioAPI\\Program.cs",
+              "RelativeDocumentMoniker": "PortfolioAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\johna\\source\\repos\\DistansAkademin\\Portfolio\\PortfolioAPI\\PortfolioAPI\\Program.cs",
+              "RelativeToolTip": "PortfolioAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T08:43:42.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PortfolioAPIContext.cs",
+              "DocumentMoniker": "C:\\Users\\johna\\source\\repos\\DistansAkademin\\Portfolio\\PortfolioAPI\\PortfolioAPI\\Data\\PortfolioAPIContext.cs",
+              "RelativeDocumentMoniker": "PortfolioAPI\\Data\\PortfolioAPIContext.cs",
+              "ToolTip": "C:\\Users\\johna\\source\\repos\\DistansAkademin\\Portfolio\\PortfolioAPI\\PortfolioAPI\\Data\\PortfolioAPIContext.cs",
+              "RelativeToolTip": "PortfolioAPI\\Data\\PortfolioAPIContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBgAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T09:06:22.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "C:\\Users\\johna\\source\\repos\\DistansAkademin\\Portfolio\\PortfolioAPI\\PortfolioAPI\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "PortfolioAPI\\Controllers\\ProjectsController.cs",
+              "ToolTip": "C:\\Users\\johna\\source\\repos\\DistansAkademin\\Portfolio\\PortfolioAPI\\PortfolioAPI\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "PortfolioAPI\\Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T09:06:11.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\johna\\source\\repos\\DistansAkademin\\Portfolio\\PortfolioAPI\\PortfolioAPI\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "PortfolioAPI\\Models\\Project.cs",
+              "ToolTip": "C:\\Users\\johna\\source\\repos\\DistansAkademin\\Portfolio\\PortfolioAPI\\PortfolioAPI\\Models\\Project.cs",
+              "RelativeToolTip": "PortfolioAPI\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T09:03:53.883Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
